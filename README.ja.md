@@ -34,14 +34,14 @@
 >
 > 紫微斗数には、六親（父母、兄弟、子女など）の読み取りに関して既知の限界があります。倪海厦先生は『天紀』の中で「斗数はもともと六親を見るのがやや弱い」と述べています（[第 2 講 前半 · 00:25:27](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1527)）。伝統的な手法の中では、鉄板神数が六親の確認に独自の強みを持っています（[00:03:15](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=195)）。それでも倪先生が紫微斗数を中核に据えたのは、地理・環境・人事と組み合わせて読むことができ、上は天文を知り、下は地理を知り、その間の人事を知るという完全な体系を形作れるからです（[00:25:43](https://www.bilibili.com/video/BV1KJsLekEfA?p=3&t=1543)）。そのため、六親に関する解釈はあくまで参考情報です。[ouranic.cn](https://ouranic.cn/?from=gh-readme-ja) の父母宮、兄弟宮、子女宮のセクションにも同じ注記があります。
 
-## 最新の更新（2026-12-04）
+## 最新の更新（2026-12-06）
 
 **3 者の学習ノートを統合した最終版**を公開しました。対象は倪海厦先生の『天紀』で紫微斗数を扱った全 17 講、**613 ブロック、26,337 件の記述**です。GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash が同じ内容をどう記したかを並べ、項目ごとに字幕や講義映像と照合しました。各項目には、どの AI の記述を採用したか、その内容をどこまで確かめられたかを示しています。3 者とも正しく記録できていなかった項目は、資料を確かめ直して書き直しました。
 
-- 記録の確かさは、**確定**が 25,731 件、**可能性あり**が 368 件、**判定不能**が 238 件です。
-- 採用した記述の内訳は Astra が 18,763 件、Kimi が 4,214 件、DeepSeek が 1,696 件です。残りの 1,664 件は再確認して書き直したものです。
+- 記録の確かさは、**確定**が 26,141 件、**可能性あり**が 84 件、**判定不能**が 112 件です。
+- 採用した記述の内訳は Astra が 18,412 件、Kimi が 3,874 件、DeepSeek が 1,426 件です。残りの 2,625 件は再確認して書き直したものです。
 
-2026-12-04 現在も再確認を続けており、[集計値](./research/nishi-video-reading-final/数据/统计.json)は今後変わります。最新の数字は[最終版の目次](./research/nishi-video-reading-final/)をご覧ください。
+再確認と最終チェックは 2026-12-06 に終わりました。数字は[最終版の目次](./research/nishi-video-reading-final/)と[集計値](./research/nishi-video-reading-final/数据/统计.json)をご覧ください。まだ決めきれない 196 件は、判断できない箇所とこれまでの読み方を[未解決の疑問](./research/nishi-video-reading-final/待解的疑问.md)（中国語）に一件ずつ載せています。授業の画面で該当箇所を赤枠で囲んだ[ウェブ版](https://renhuai123.github.io/nishi-ziwei-biji/daijie/)もあります。読める・聞き取れる方は、各項目の「回报」（報告）リンクからお知らせください。
 
 各講には、そのまま読めるノートと構造化データ（JSON）が 1 点ずつあります（中国語）。最終版に講義映像のスクリーンショットは含まれていません。3 者がもともとどう書いていたかは、[前回公開した個別の学習ノート](./research/nishi-video-reading-sanjia/)で読み比べられます。
 
@@ -49,7 +49,7 @@
 <p align="center">
 <a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-ja-dark.svg">
-<img src="./docs/final-progress/progress-ja-light.svg" width="900" alt="全 17 回の進捗：各回のブロック数、① 差分・③ Kimi 初見・③ DeepSeek 再読・④ 照合・⑤ 判定・⑥ 確定の完了ブロック数、⑤⑥ の担当モデル、まとめの確定状況">
+<img src="./docs/final-progress/progress-ja-light.svg" width="900" alt="全 17 回の進捗：各回のブロック数、① 差分・③ Kimi 初見・③ DeepSeek 初見・④ 照合・⑤ 判定・⑥ 確定の完了ブロック数、⑤⑥ の担当モデル、まとめの確定状況">
 </picture></a>
 </p>
 <p align="center"><sub>表をクリックするとサイト上の最終版目次が開きます</sub></p>
@@ -330,7 +330,7 @@ npm test             # charting regression tests
 | データセット（Releases：518,400 件の命盤のサンプル v3.0、13 テーマの解釈 v4.0） | [CC BY 4.0](./DATASET-LICENSE)：クレジットを表記すれば商用利用も可能 |
 | 古典の原文 | パブリックドメイン |
 | 倪海厦の言葉（`docs/tianji-ziwei/`） | [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md)：**非商用のみ** |
-| 研究ディレクトリ（`research/nishi-video-reading/`） | コードは [MIT](./research/nishi-video-reading/LICENSE)、ドキュメントは CC BY 4.0（元のリポジトリと同じ）。その中に含まれる倪海厦の短い引用は**対象外**です：著作権は権利者に帰属し、学習目的でのみ引用しています。これらを大量に再利用する場合は、上記の引用と同じく [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) の条件が適用されます |
+| 研究ディレクトリ（`research/nishi-video-reading/` 160 万フレーム精読、[`-sanjia/`](./research/nishi-video-reading-sanjia/) 三者の独立学習ノート、[`-final/`](./research/nishi-video-reading-final/) 統合最終版） | コードは [MIT](./research/nishi-video-reading/LICENSE)、ドキュメントは CC BY 4.0（元のリポジトリと同じ）。その中に含まれる倪海厦の短い引用は**対象外**です：著作権は権利者に帰属し、学習目的でのみ引用しています。これらを大量に再利用する場合は、上記の引用と同じく [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) の条件が適用されます |
 
 **要するに**：コードとデータは、出典を明記すれば商用も含めて自由に使えます。倪先生の言葉は非商用の学習目的に限ります（データセットの解釈や研究ディレクトリに含まれる引用も、同様にそれらのライセンスの対象外です）。
 

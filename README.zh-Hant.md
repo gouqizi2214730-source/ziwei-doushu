@@ -40,7 +40,7 @@
 
 | | 章節 | 一句話 |
 |---|------|--------|
-| 一 | [本輪更新（12-04）](#一本輪更新2026-12-04) | 三家合併最終版，17 集、613 個區塊、26,337 條說法 |
+| 一 | [本輪更新（12-06）](#一本輪更新2026-12-06) | 三家合併最終版完工，17 集、613 個區塊、26,337 條說法；196 條待解的疑問歡迎回報 |
 | | [上一輪更新（12-01）](#上一輪更新2026-12-01-三家-ai-獨立學習筆記) | 三家 AI 獨立學習筆記，51 份康奈爾筆記、3,121 張自繪示意圖、80 個並排案例。更早見[11-21 圖文筆記](#更早的更新2026-11-21)和[11-13 逐幀精讀](#更早一輪2026-11-13) |
 | 二·新 | [13 維解讀數據集 v4.0](#二新13-維解讀數據集-v402026-10-15) | 2026-10-15 新版斷語，67.5 萬命盤，按年份下載 |
 | 二 | [51.8 萬命盤樣本數據集](#二518-萬命盤樣本數據集) | 規格、下載、用途、許可 |
@@ -56,14 +56,14 @@
 
 ---
 
-## 一、本輪更新（2026-12-04）
+## 一、本輪更新（2026-12-06）
 
 **三家合併最終版**收錄了倪海廈《天紀》紫微斗數 17 集的學習筆記，共 **613 個區塊、26,337 條說法**。我們把 GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash 寫到的同一件事排在一起，逐條對照字幕或課堂畫面，標明最後採用誰的寫法、對這條課堂紀錄有多大把握。三家都沒寫對的，就用重新核對後的寫法。
 
-- **定檔**　確定 25,731 條，可能 368 條，無法確定 238 條。
-- **採用**　Astra 18,763 條，Kimi 4,214 條，DeepSeek 1,696 條，重新核對 1,664 條。
+- **定檔**　確定 26,141 條，可能 84 條，無法確定 112 條。
+- **採用**　Astra 18,412 條，Kimi 3,874 條，DeepSeek 1,426 條，重新核對 2,625 條。
 
-截至 2026-12-04，回頭複核仍在進行，[統計數字](./research/nishi-video-reading-final/数据/统计.json)會變，以[最終版目錄首頁](./research/nishi-video-reading-final/)為準。
+補看和最後的收尾把關已在 2026-12-06 做完，[統計數字](./research/nishi-video-reading-final/数据/统计.json)以[最終版目錄首頁](./research/nishi-video-reading-final/)為準。仍拿不準的 196 條，每一條拿不準的地方、有過的幾種讀法和可以怎麼幫，都列在[待解的疑問](./research/nishi-video-reading-final/待解的疑问.md)（[附紅框課堂畫面的網頁版](https://renhuai123.github.io/nishi-ziwei-biji/daijie/)）。看得清、聽得出的朋友，歡迎點每條後面的「回報」告訴我們。
 
 每集有一份可以直接閱讀的筆記和一份結構化資料（JSON），內容為簡體中文。最終版不含影片截圖。想看三家原來各自怎麼寫，可以讀[上一輪的三家獨立學習筆記](./research/nishi-video-reading-sanjia/)。
 
@@ -71,7 +71,7 @@
 <p align="center">
 <a href="https://renhuai123.github.io/nishi-ziwei-biji/zuizhong/"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./docs/final-progress/progress-zh-Hant-dark.svg">
-<img src="./docs/final-progress/progress-zh-Hant-light.svg" width="900" alt="17 集各步的完成情況：每集的塊數，① 找不同、③ Kimi 盲看、③ DeepSeek 複看、④ 比對、⑤ 裁定、⑥ 敲定各做完多少塊，第 ⑤⑥ 步由誰做，全集總結是否已敲定">
+<img src="./docs/final-progress/progress-zh-Hant-light.svg" width="900" alt="17 集各步的完成情況：每集的塊數，① 找不同、③ Kimi 盲看、③ DeepSeek 盲看、④ 比對、⑤ 裁定、⑥ 敲定各做完多少塊，第 ⑤⑥ 步由誰做，全集總結是否已敲定">
 </picture></a>
 </p>
 <p align="center"><sub>點表格進入網站上的最終版目錄</sub></p>
@@ -750,7 +750,7 @@ npm test            # 排盘引擎回归（768 盘 × 紫微铁律、夏令时�
 
 | | 內容 |
 |---|---|
-| ✅ **開源** | 排盤引擎（`lib/ziwei/`）、古籍公版原文（`lib/classics/`）、SEO 知識圖譜（`lib/seo/`）、Demo 界面、51.8 萬樣本數據集、13 維解讀數據集 v4.0、160 萬幀逐幀精讀的方法 / 腳本 / 提示詞與 17 集公開摘要（`research/nishi-video-reading/`） |
+| ✅ **開源** | 排盤引擎（`lib/ziwei/`）、古籍公版原文（`lib/classics/`）、SEO 知識圖譜（`lib/seo/`）、Demo 界面、51.8 萬樣本數據集、13 維解讀數據集 v4.0、160 萬幀逐幀精讀的方法 / 腳本 / 提示詞與 17 集公開摘要（`research/nishi-video-reading/`）、三家獨立學習筆記（`research/nishi-video-reading-sanjia/`）、三家合併最終版（文字版、數據 JSON、示意圖、待解的疑問，`research/nishi-video-reading-final/`） |
 | ❌ **不開源** | 斷語庫（`lib/ziwei/db-analysis.ts` 是佔位，線上是上萬行的 13 主題斷語）、AI 解讀 prompt、後端 API（`/api/interpret` 等）、用戶系統（登錄 / 會員 / 支付）、服務端安全（簽名、防刷、水印）、部署配置、160 萬幀精讀用到的視頻畫面 / 幀圖片（康奈爾筆記全文 2026-11-20 起已公開） |
 
 如果你需要 AI 解讀能力，可以參考 `lib/ziwei/patterns.ts` 和 `heming-knowledge.ts` 裡的知識庫，結合任意 LLM 自行構建 prompt。
@@ -777,7 +777,7 @@ npm test            # 排盘引擎回归（768 盘 × 紫微铁律、夏令时�
 | **數據**（Releases 中的 51.8 萬樣本數據集 v3.0、13 維解讀數據集 v4.0） | [CC BY 4.0](./DATASET-LICENSE) · 要求 attribution | 商用也行，**註明數據來源即可** |
 | **古籍原文**（骨髓賦、紫微斗數全集 / 全書等） | Public Domain | 古書都是公有領域，不存在版權 |
 | **倪師原話**（[`docs/tianji-ziwei/`](./docs/tianji-ziwei/)） | [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) | 可以引用、轉載，註明出處；**不許商用**，改編後用同樣協議 |
-| **研究目錄**（[`research/nishi-video-reading/`](./research/nishi-video-reading/)，160 萬幀逐幀精讀） | 代碼 [MIT](./research/nishi-video-reading/LICENSE)；文檔 CC BY 4.0（沿用原倉庫） | 代碼拿去隨便用；文檔轉載註明出處；**其中引用的倪師原話短句不在授權內** |
+| **研究目錄**（[`research/nishi-video-reading/`](./research/nishi-video-reading/) 160 萬幀逐幀精讀、[`-sanjia/`](./research/nishi-video-reading-sanjia/) 三家獨立學習筆記、[`-final/`](./research/nishi-video-reading-final/) 三家合併最終版） | 代碼 [MIT](./research/nishi-video-reading/LICENSE)；文檔 CC BY 4.0（沿用原倉庫） | 代碼拿去隨便用；文檔轉載註明出處；**其中引用的倪師原話短句不在授權內** |
 
 **研究目錄裡的倪師原話**：公開摘要和文檔裡引用的倪師原話短句不在上表 MIT / CC BY 4.0 的授權範圍內，著作權歸原權利人，只作學習引用；要把這些原話單獨成批使用，按第五章倪師原話的 [CC BY-NC-SA 4.0](./docs/tianji-ziwei/LICENSE.md) 處理。
 
